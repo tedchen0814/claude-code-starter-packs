@@ -82,6 +82,22 @@ Claude 會先問你想做什麼（例如「連接 Obsidian」「把網頁放上�
 
 ---
 
+## 延伸技能：動畫簡報（選用）
+
+裝好 Claude Code 之後，如果你常做技術分享，可以再加裝 [rd-motion-deck](https://github.com/tedchen0814/rd-motion-deck)：給它一個工程主題，一次做出**內嵌原理動畫的 PowerPoint 簡報**，以及**有中文配音和字幕的解說影片**，也能套用你自己的公司範本。
+
+它是獨立的 repo，不在上面的編號清單裡。在 Claude Code 貼上這段話就能安裝：
+
+```
+幫我安裝這個 skill：https://github.com/tedchen0814/rd-motion-deck
+```
+
+- 需要 Git、Node.js 22 以上、ffmpeg、Python 3.9 以上，缺少時安裝程式會提醒。
+- 會一起安裝 15 個 skill，建議選「只裝在某個專案」，避免每個對話都多載入。
+- 預設的配音會把旁白文字送到微軟的線上語音服務，請不要放入機密資料。
+
+---
+
 ## Repo 結構
 
 ```
